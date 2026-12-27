@@ -1,0 +1,34 @@
+{
+  "name": "ts-fetch-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/marked": "^5.0.2",
+    "@types/marked-terminal": "^6.1.1",
+    "@types/node": "^26.6.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-sdk-client": "^0.0.1-rc.1",
+    "@tavily/core": "^1.1.0",
+    "boxen": "^5.1.2",
+    "chalk": "^4.1.2",
+    "dotenv": "^18.0.10",
+    "marked": "^4.3.0",
+    "marked-terminal": "^6.3.1",
+    "openai": "^7.65.0",
+    "ora": "^5.4.1"
+  }
+}

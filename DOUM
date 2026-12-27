@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# DOUM — Harness Bench platform entrypoint.
+# Usage: DOUM --baseurl <url> --key <temporary-key> prompt "<full prompt>"
+# Keeps the caller's working directory and the Runner-provided proxy/CA environment.
+set -euo pipefail
+
+# Node's built-in fetch only honours HTTP_PROXY/HTTPS_PROXY when this is enabled.
+export NODE_USE_ENV_PROXY=1
+
+exec /usr/bin/node /root/ts-fetch-demo/platform-agent.mjs "$@"

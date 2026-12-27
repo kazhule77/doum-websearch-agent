@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+*.bak
+.platform-agent*.bak
+.run-agent*.bak
+*.log
+agent_trace_*.jsonl
+__pycache__/
+*.pyc
+.DS_Store
